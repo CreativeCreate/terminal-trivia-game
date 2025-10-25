@@ -63,21 +63,6 @@ Each game session is automatically saved as a JSON file with:
 
 Files are saved with the format: `game_data_YYYYMMDD_HHMMSS.json`
 
-## 🛠️ Technical Details
-
-### Python Concepts Used
-
-- **Regular Expressions**: For name validation
-- **JSON**: For saving game data
-- **Datetime**: For timestamping game sessions
-- **Functions**: Modular code organization
-- **Global Variables**: Player name management
-- **Dictionaries**: Question data and outcomes storage
-- **Lists**: Tracking player decisions
-- **Loops**: `for` and `while` loops for game flow
-- **Conditional Logic**: Multiple `if/elif/else` statements
-- **File I/O**: Writing JSON data to files
-
 ### Code Structure
 
 ```
@@ -99,28 +84,6 @@ Each category contains 3 unique questions:
 **Starfleet History**: Captains, ships, and missions  
 **Alien Species**: Races, cultures, and the Prime Directive  
 **Starship Technology**: Warp drives, transporters, and phasers
-
-## 🎯 Assignment Requirements
-
-This project demonstrates proficiency in:
-
-- ✅ Functions and modular programming
-- ✅ Regular expressions for input validation
-- ✅ Data structures (lists, dictionaries)
-- ✅ Control flow (loops and conditionals)
-- ✅ File operations and JSON handling
-- ✅ User input validation
-- ✅ Error handling
-- ✅ Code documentation
-
-## 🖖 Credits
-
-Created for CS113 - Introduction to Python Programming  
-Theme inspired by Star Trek franchise
-
-## 📄 License
-
-Educational project for CS113 coursework.
 
 ---
 
