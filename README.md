@@ -29,7 +29,7 @@ Make sure you have Python 3.x installed on your system.
 ### Running the Game
 
 ```bash
-python cs113_assignment_1_wordgame.py
+python main.py
 ```
 
 ### Gameplay Instructions
